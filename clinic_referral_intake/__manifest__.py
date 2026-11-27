@@ -12,7 +12,7 @@
     'website': "https://graymatterlogic.com",
     'category': 'Healthcare',
     'version': '19.0.1.0.0',
-    'license': 'MIT',
+    'license': 'Other OSI approved licence',
     'depends': ['crm', 'mail'],
     'data': [
         'security/ir.model.access.csv',
