@@ -1,0 +1,33 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# Virtual environments
+tools/.venv/
+.venv/
+env/
+
+# Logs
+*.log
+
+# Real patient data (never commit)
+test_data/real/
+C:\ReferralInbox/
+
+# Environment / secrets
+.env
+*.key
+*.pem
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~

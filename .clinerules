@@ -1,0 +1,60 @@
+# Cline Rules — Clinic Referral Intake
+
+## 0. ALWAYS ASK — DO NOT ASSUME (overrides everything)
+- If you are not sure, ask. If two options look equally good, ask which one.
+- Don't invent field names, values, credentials, model names, file paths, or business rules.
+- Don't treat suggestions as decided. Anything marked as a proposal or "e.g." needs confirmation.
+- Don't silently work around an error. Report it and ask how to proceed.
+- When you ask, give options, explain implications, state your recommendation, then **wait**.
+
+## 1. Use full paths
+- The terminal starts in `C:\odoo\custom_addons`.
+
+## 2. Read the Odoo 19 source for real examples before writing code
+- Never rely on memory for Odoo 19 APIs.
+
+## 3. Ask before
+- Installing software, pulling large models, changing `odoo.conf` or Windows services
+- Deleting files, or any git push
+
+## 4. Never print or log extracted patient values (PHI)
+- Log IDs, states and timings only. Ontario PHIPA compliance.
+
+## 5. After Python model changes, restart Odoo and upgrade the module
+```powershell
+Restart-Service odoo-server-19.0
+# Then upgrade via Odoo UI or: -u clinic_referral_intake
+```
+
+## 6. Commit at end of each phase with a clear message
+- Never commit real data, API keys or credentials.
+
+## 7. Stop at every STOP — review
+- Summarise what was done, what was tested, and any open questions.
+
+## 8. Customization approval
+- Never add, remove or rename an Odoo field, model, view, menu, group, stage, tag, automated action, report or system parameter without first asking Asad *which fields or customizations he wants* and getting explicit approval.
+
+---
+
+## What Cline can access
+
+| Resource | Access | How |
+|---|---|---|
+| Odoo custom addons `C:\odoo\custom_addons` | Read + write | Workspace folder (git repo root) |
+| Odoo 19 Community source (read-only) | Read-only | `C:\Program Files\Odoo 19.0.20261126\server\odoo` |
+| Live n8n instance | Read + write | `http://127.0.0.1:5678` (n8n MCP / API) |
+| n8n workflow files | Read + write | `C:\n8n-workflows` |
+
+## Key Paths
+
+| Resource | Path |
+|---|---|
+| Git repo root | `C:\odoo\custom_addons` |
+| Odoo module | `C:\odoo\custom_addons\clinic_referral_intake` |
+| Odoo (read-only) | `C:\Program Files\Odoo 19.0.20261126\server\odoo` |
+| n8n workflows | `C:\n8n-workflows` |
+| n8n live | `http://127.0.0.1:5678` |
+| Ollama | `http://127.0.0.1:11434` |
+| Odoo | `http://127.0.0.1:8069` |
+| Runtime folders | `C:\ReferralInbox\{incoming,processing,processed,failed}` |

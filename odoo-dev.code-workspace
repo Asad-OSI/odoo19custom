@@ -5,6 +5,9 @@
 		},
 		{
 			"path": "../../Program Files/Odoo 19.0.20261126/server/odoo"
+		},
+		{
+			"path": "../../n8n-workflows"
 		}
 	],
 	"settings": {}
