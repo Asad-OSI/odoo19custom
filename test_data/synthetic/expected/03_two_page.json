@@ -1,0 +1,47 @@
+{
+  "patient": {
+    "first_name": "Robert",
+    "last_name": "Tanaka",
+    "date_of_birth": "1978-03-05",
+    "sex": "M",
+    "health_card_number": "1111222233",
+    "health_card_version": "1",
+    "phone": "(289) 555-0156",
+    "email": "r.tanaka@email.com",
+    "address": {
+      "street": "123 Fake Street",
+      "city": "Toronto",
+      "province": "ON",
+      "postal_code": "M5V 3A8"
+    }
+  },
+  "referral": {
+    "referral_date": "2026-11-15",
+    "urgency": "urgent",
+    "reason": "Chronic migraines unresponsive to medication",
+    "diagnosis": "G43.909 - Migraine, unspecified",
+    "requested_service": "Orthopaedic Consultation",
+    "notes": "Patient reports 4-5 headaches per week, lasting 8-12 hours."
+  },
+  "referrer": {
+    "physician_name": "",
+    "billing_number": "555123456",
+    "clinic_name": "Brampton Wellness Clinic",
+    "phone": "",
+    "fax": "(905) 555-8844"
+  },
+  "meta": {
+    "document_is_referral": true,
+    "page_count": 1,
+    "confidence": {
+      "patient.first_name": 0.98,
+      "patient.last_name": 0.98,
+      "patient.date_of_birth": 0.97,
+      "patient.health_card_number": 0.95,
+      "referrer.physician_name": 0.97,
+      "referral.reason": 0.96,
+      "referral.urgency": 0.95
+    },
+    "overall_confidence": 0.97
+  }
+}

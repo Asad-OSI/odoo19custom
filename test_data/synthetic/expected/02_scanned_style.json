@@ -1,0 +1,47 @@
+{
+  "patient": {
+    "first_name": "Maria",
+    "last_name": "Garcia Santos",
+    "date_of_birth": "1992-08-23",
+    "sex": "M",
+    "health_card_number": "9876543210",
+    "health_card_version": "1",
+    "phone": "(647) 555-0198",
+    "email": "",
+    "address": {
+      "street": "123 Fake Street",
+      "city": "Toronto",
+      "province": "ON",
+      "postal_code": "M5V 3A8"
+    }
+  },
+  "referral": {
+    "referral_date": "2026-11-10",
+    "urgency": "routine",
+    "reason": "Knee pain and swelling after sports injury",
+    "diagnosis": "",
+    "requested_service": "Orthopaedic Consultation",
+    "notes": ""
+  },
+  "referrer": {
+    "physician_name": "",
+    "billing_number": "987654321",
+    "clinic_name": "Elmwood Medical Centre",
+    "phone": "",
+    "fax": "(905) 555-0077"
+  },
+  "meta": {
+    "document_is_referral": true,
+    "page_count": 1,
+    "confidence": {
+      "patient.first_name": 0.98,
+      "patient.last_name": 0.98,
+      "patient.date_of_birth": 0.97,
+      "patient.health_card_number": 0.95,
+      "referrer.physician_name": 0.97,
+      "referral.reason": 0.96,
+      "referral.urgency": 0.95
+    },
+    "overall_confidence": 0.97
+  }
+}

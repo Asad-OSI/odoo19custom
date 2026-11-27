@@ -1,0 +1,47 @@
+{
+  "patient": {
+    "first_name": "Dorothy",
+    "last_name": "Williams",
+    "date_of_birth": "1952-12-03",
+    "sex": "M",
+    "health_card_number": "3333444455",
+    "health_card_version": "1",
+    "phone": "(905) 555-0144",
+    "email": "d.williams@email.com",
+    "address": {
+      "street": "123 Fake Street",
+      "city": "Toronto",
+      "province": "ON",
+      "postal_code": "M5V 3A8"
+    }
+  },
+  "referral": {
+    "referral_date": "2026-11-25",
+    "urgency": "urgent",
+    "reason": "Palpitations and occasional chest discomfort",
+    "diagnosis": "I49.1 (Atrial premature depolarizations)",
+    "requested_service": "Cardiology Consultation - Echocardiogram",
+    "notes": "Patient has history of hypertension on Lisinopril 10mg."
+  },
+  "referrer": {
+    "physician_name": "",
+    "billing_number": "222333444",
+    "clinic_name": "Burlington Internal Medicine",
+    "phone": "",
+    "fax": "(905) 555-5566"
+  },
+  "meta": {
+    "document_is_referral": true,
+    "page_count": 1,
+    "confidence": {
+      "patient.first_name": 0.98,
+      "patient.last_name": 0.98,
+      "patient.date_of_birth": 0.97,
+      "patient.health_card_number": 0.95,
+      "referrer.physician_name": 0.97,
+      "referral.reason": 0.96,
+      "referral.urgency": 0.95
+    },
+    "overall_confidence": 0.97
+  }
+}

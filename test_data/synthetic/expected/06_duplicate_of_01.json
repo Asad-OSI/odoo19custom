@@ -1,0 +1,47 @@
+{
+  "patient": {
+    "first_name": "James",
+    "last_name": "Mitchell",
+    "date_of_birth": "1985-04-12",
+    "sex": "M",
+    "health_card_number": "1234567890",
+    "health_card_version": "1",
+    "phone": "(416) 555-0142",
+    "email": "james.mitchell@email.com",
+    "address": {
+      "street": "123 Fake Street",
+      "city": "Toronto",
+      "province": "ON",
+      "postal_code": "M5V 3A8"
+    }
+  },
+  "referral": {
+    "referral_date": "2026-11-15",
+    "urgency": "routine",
+    "reason": "Persistent lower back pain for 6 weeks",
+    "diagnosis": "Lumbago with sciatica (M54.16)",
+    "requested_service": "Orthopaedic Consultation",
+    "notes": ""
+  },
+  "referrer": {
+    "physician_name": "",
+    "billing_number": "123456789",
+    "clinic_name": "Downtown Family Health Team",
+    "phone": "",
+    "fax": "(416) 555-9900"
+  },
+  "meta": {
+    "document_is_referral": true,
+    "page_count": 1,
+    "confidence": {
+      "patient.first_name": 0.98,
+      "patient.last_name": 0.98,
+      "patient.date_of_birth": 0.97,
+      "patient.health_card_number": 0.95,
+      "referrer.physician_name": 0.97,
+      "referral.reason": 0.96,
+      "referral.urgency": 0.95
+    },
+    "overall_confidence": 0.97
+  }
+}

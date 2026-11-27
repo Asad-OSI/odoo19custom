@@ -1,0 +1,47 @@
+{
+  "patient": {
+    "first_name": "Ahmed",
+    "last_name": "Hassan",
+    "date_of_birth": "1975-06-18",
+    "sex": "M",
+    "health_card_number": "2222333344",
+    "health_card_version": "1",
+    "phone": "(647) 555-0188",
+    "email": "",
+    "address": {
+      "street": "123 Fake Street",
+      "city": "Toronto",
+      "province": "ON",
+      "postal_code": "M5V 3A8"
+    }
+  },
+  "referral": {
+    "referral_date": "2026-11-15",
+    "urgency": "emergent",
+    "reason": "Acute abdominal pain, possible appendicitis",
+    "diagnosis": "K35.9 (Acute appendicitis, unspecified)",
+    "requested_service": "Orthopaedic Consultation",
+    "notes": ""
+  },
+  "referrer": {
+    "physician_name": "",
+    "billing_number": "444555666",
+    "clinic_name": "Scarborough Emergency Care",
+    "phone": "",
+    "fax": "(416) 555-6677"
+  },
+  "meta": {
+    "document_is_referral": true,
+    "page_count": 1,
+    "confidence": {
+      "patient.first_name": 0.98,
+      "patient.last_name": 0.98,
+      "patient.date_of_birth": 0.97,
+      "patient.health_card_number": 0.95,
+      "referrer.physician_name": 0.97,
+      "referral.reason": 0.96,
+      "referral.urgency": 0.95
+    },
+    "overall_confidence": 0.97
+  }
+}

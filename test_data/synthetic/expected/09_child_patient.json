@@ -1,0 +1,47 @@
+{
+  "patient": {
+    "first_name": "Emma",
+    "last_name": "Thompson",
+    "date_of_birth": "2018-02-14",
+    "sex": "M",
+    "health_card_number": "5555666677",
+    "health_card_version": "1",
+    "phone": "(289) 555-0165",
+    "email": "",
+    "address": {
+      "street": "123 Fake Street",
+      "city": "Toronto",
+      "province": "ON",
+      "postal_code": "M5V 3A8"
+    }
+  },
+  "referral": {
+    "referral_date": "2026-11-15",
+    "urgency": "routine",
+    "reason": "Speech delay, not speaking full sentences",
+    "diagnosis": "F80.1 (Expressive language development disorder)",
+    "requested_service": "Orthopaedic Consultation",
+    "notes": ""
+  },
+  "referrer": {
+    "physician_name": "",
+    "billing_number": "777888999",
+    "clinic_name": "Hamilton Pediatric Associates",
+    "phone": "",
+    "fax": "(905) 555-3344"
+  },
+  "meta": {
+    "document_is_referral": true,
+    "page_count": 1,
+    "confidence": {
+      "patient.first_name": 0.98,
+      "patient.last_name": 0.98,
+      "patient.date_of_birth": 0.97,
+      "patient.health_card_number": 0.95,
+      "referrer.physician_name": 0.97,
+      "referral.reason": 0.96,
+      "referral.urgency": 0.95
+    },
+    "overall_confidence": 0.97
+  }
+}

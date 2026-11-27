@@ -1,0 +1,47 @@
+{
+  "patient": {
+    "first_name": "Benjamin",
+    "last_name": "Foster",
+    "date_of_birth": "1990-07-25",
+    "sex": "M",
+    "health_card_number": "8888999900",
+    "health_card_version": "1",
+    "phone": "(416) 555-0122",
+    "email": "",
+    "address": {
+      "street": "123 Fake Street",
+      "city": "Toronto",
+      "province": "ON",
+      "postal_code": "M5V 3A8"
+    }
+  },
+  "referral": {
+    "referral_date": "",
+    "urgency": "routine",
+    "reason": "Persistent cough for 3 weeks",
+    "diagnosis": "R05.9 (Cough, unspecified)",
+    "requested_service": "Orthopaedic Consultation",
+    "notes": ""
+  },
+  "referrer": {
+    "physician_name": "",
+    "billing_number": "999000111",
+    "clinic_name": "Etobicoke Health Clinic",
+    "phone": "",
+    "fax": "(416) 555-7788"
+  },
+  "meta": {
+    "document_is_referral": true,
+    "page_count": 1,
+    "confidence": {
+      "patient.first_name": 0.98,
+      "patient.last_name": 0.98,
+      "patient.date_of_birth": 0.97,
+      "patient.health_card_number": 0.95,
+      "referrer.physician_name": 0.97,
+      "referral.reason": 0.96,
+      "referral.urgency": 0.95
+    },
+    "overall_confidence": 0.97
+  }
+}
